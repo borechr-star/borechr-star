@@ -53,6 +53,10 @@ $ cat motto.txt
   </tr>
 </table>
 
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@main/assets/skills.png" width="88%" alt="capability matrix" />
+</div>
+
 ## 武器库
 
 <div align="center">
@@ -78,10 +82,12 @@ $ cat motto.txt
 
 ## GitHub 数据
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=borechr-star&show_icons=true&hide_border=true&bg_color=0B1020&title_color=A48CFF&text_color=C8D3E8&icon_color=6D5EFC&custom_title=%E9%80%86%E5%90%91%E6%A1%A3%E6%A1%88&rank_icon=github&hide=prs,issues" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=borechr-star&layout=compact&hide_border=true&bg_color=0B1020&title_color=A48CFF&text_color=C8D3E8&langs_count=8" alt="langs" />
-</div>
+<table>
+  <tr>
+    <td align="center" valign="middle"><img width="440" src="https://github-readme-stats.vercel.app/api?username=borechr-star&show_icons=true&hide_border=true&bg_color=0B1020&title_color=A48CFF&text_color=C8D3E8&icon_color=6D5EFC&custom_title=%E9%80%86%E5%90%91%E6%A1%A3%E6%A1%88&rank_icon=github&hide=prs,issues" alt="stats" /></td>
+    <td align="center" valign="middle"><img width="330" src="https://github-readme-stats.vercel.app/api/top-langs/?username=borechr-star&layout=compact&hide_border=true&bg_color=0B1020&title_color=A48CFF&text_color=C8D3E8&langs_count=8" alt="langs" /></td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=borechr-star&hide_border=true&background=0B1020&stroke=232A45&ring=6D5EFC&fire=A48CFF&currStreakNum=C8D3E8&sideNums=C8D3E8&currStreakLabel=A48CFF&sideLabels=8E9AB8&dates=6B7590" alt="streak" />
