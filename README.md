@@ -47,12 +47,12 @@ Windows 桌面工具开发者。习惯从系统底层一路写到界面：用 Wi
 
 <div align="center">
   <a href="https://github.com/borechr-star/footstepboost">
-    <img src="https://cdn.jsdelivr.net/gh/borechr-star/FootstepBoost@main/docs/preview.png" alt="FootstepBoost 界面" width="76%" />
+    <img src="https://cdn.jsdelivr.net/gh/borechr-star/FootstepBoost@main/docs/preview.png" alt="FootstepBoost 界面" width="64%" />
   </a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/borechr-star/footstepboost/releases/latest"><img src="https://img.shields.io/badge/下载最新版-Windows%20x64-6d5efc?style=for-the-badge&logo=windows&logoColor=white&labelColor=0b1020" alt="download" /></a>
+  <a href="https://github.com/borechr-star/footstepboost/releases/latest"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%E7%89%88%20%C2%B7%20WINDOWS%20X64-6d5efc?style=for-the-badge&logo=windows&logoColor=white&labelColor=0b1020" alt="download" /></a>
 </div>
 
 <div align="center">
