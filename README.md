@@ -23,7 +23,7 @@ Windows 桌面工具开发者。做音频、做自动化，也做一点点逆向
 
 <div align="center">
   <a href="https://github.com/borechr-star/footstepboost">
-    <img src="https://cdn.jsdelivr.net/gh/borechr-star/FootstepBoost@main/docs/preview.png" alt="FootstepBoost 界面" width="62%" />
+    <img src="https://cdn.jsdelivr.net/gh/borechr-star/FootstepBoost@main/docs/preview.png" alt="FootstepBoost 界面" width="52%" />
   </a>
 </div>
 
