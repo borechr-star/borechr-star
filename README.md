@@ -33,7 +33,9 @@ Windows 桌面工具开发者。做音频、做自动化，也做一点点逆向
   <a href="https://github.com/borechr-star/footstepboost"><img src="https://img.shields.io/badge/%E6%BA%90%E7%A0%81-2b3040?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1020" alt="source" /></a>
 </div>
 
-<sub>Windows 10 / 11 · Python + WASAPI 进程回环 · v3.4.1 · MIT</sub>
+<div align="center">
+  <sub>Windows 10 / 11 · Python + WASAPI 进程回环 · v3.4.1 · MIT</sub>
+</div>
 
 <br />
 
