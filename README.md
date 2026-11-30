@@ -1,5 +1,6 @@
+<!-- banner 走 jsDelivr（commit 固定，避免缓存旧图；换图后同步改 hash） -->
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@main/assets/banner.png" alt="不解风吹 / borechr-star" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@51b04b0/assets/banner.png" alt="不解风吹 / borechr-star" width="100%" />
 </div>
 
 ### 你好，我是不解风吹
