@@ -88,6 +88,16 @@ $ cat motto.txt
 </div>
 
 <div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=borechr-star&theme=github_dark" alt="profile details" width="86%" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=borechr-star&theme=github_dark" alt="repos per language" width="27%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=borechr-star&theme=github_dark" alt="most commit language" width="27%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=borechr-star&theme=github_dark&utcOffset=8" alt="productive time" width="27%" />
+</div>
+
+<div align="center">
   <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@output/github-contribution-grid-snake.svg" alt="snake" width="100%" />
 </div>
 
