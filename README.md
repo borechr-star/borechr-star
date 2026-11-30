@@ -105,10 +105,6 @@ $ cat motto.txt
   <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@3f5a4e2/assets/divider.png" width="92%" alt="" />
 </div>
 
-## 奖项与荣誉
-
-<!-- 收到真实奖项后按「年份 · 赛事 · 奖项」逐条替换本段 -->
-<sub>竞赛、漏洞提交与作品评选的记录整理中，暂未公开。</sub>
 
 ## 原则
 
