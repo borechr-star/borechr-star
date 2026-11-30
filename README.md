@@ -15,7 +15,7 @@
 </div>
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@main/assets/divider.png" width="92%" alt="" />
+  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@3f5a4e2/assets/divider.png" width="92%" alt="" />
 </div>
 
 ```bash
@@ -37,7 +37,7 @@ $ cat motto.txt
 </table>
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@main/assets/divider.png" width="92%" alt="" />
+  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@3f5a4e2/assets/divider.png" width="92%" alt="" />
 </div>
 
 ## 能力
@@ -73,7 +73,7 @@ $ cat motto.txt
 </div>
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@main/assets/divider.png" width="92%" alt="" />
+  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@3f5a4e2/assets/divider.png" width="92%" alt="" />
 </div>
 
 ## GitHub 数据
@@ -92,7 +92,7 @@ $ cat motto.txt
 </div>
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@main/assets/divider.png" width="92%" alt="" />
+  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@3f5a4e2/assets/divider.png" width="92%" alt="" />
 </div>
 
 ## 奖项与荣誉
@@ -113,7 +113,7 @@ $ cat motto.txt
 `二进制分析` &nbsp; `脱壳与反混淆` &nbsp; `协议逆向` &nbsp; `恶意样本分析` &nbsp; `Windows 内核与系统机制`
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@main/assets/divider.png" width="92%" alt="" />
+  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@3f5a4e2/assets/divider.png" width="92%" alt="" />
 </div>
 
 <div align="center">
