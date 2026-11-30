@@ -29,12 +29,12 @@
 
 <br />
 
-|  |  |
-| :-- | :-- |
-| **NAME** | 不解风吹 |
-| **ALIAS** | borechr-star |
-| **FIELD** | Windows · Real-Time Audio · Reverse Engineering |
-| **PRINCIPLE** | 可复现 · 可解释 · 克制 |
+<table>
+  <tr><td><b>NAME</b></td><td>不解风吹</td></tr>
+  <tr><td><b>ALIAS</b></td><td>borechr-star</td></tr>
+  <tr><td><b>FIELD</b></td><td>Windows · Real-Time Audio · Reverse Engineering</td></tr>
+  <tr><td><b>PRINCIPLE</b></td><td>可复现 · 可解释 · 克制</td></tr>
+</table>
 
 <br />
 
