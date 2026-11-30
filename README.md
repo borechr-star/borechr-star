@@ -79,7 +79,7 @@ $ cat motto.txt
 ## GitHub 数据
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=borechr-star&show_icons=true&hide_border=true&bg_color=0B1020&title_color=A48CFF&text_color=C8D3E8&icon_color=6D5EFC&include_all_commits=true&rank_icon=github" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=borechr-star&show_icons=true&hide_border=true&bg_color=0B1020&title_color=A48CFF&text_color=C8D3E8&icon_color=6D5EFC&custom_title=%E9%80%86%E5%90%91%E6%A1%A3%E6%A1%88&rank_icon=github&hide=prs,issues" alt="stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=borechr-star&layout=compact&hide_border=true&bg_color=0B1020&title_color=A48CFF&text_color=C8D3E8&langs_count=8" alt="langs" />
 </div>
 
