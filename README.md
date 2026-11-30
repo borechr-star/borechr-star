@@ -1,6 +1,6 @@
 <!-- banner 走 jsDelivr（commit 固定，避免缓存旧图；换图后同步改 hash） -->
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@51b04b0/assets/banner.png" alt="不解风吹 / borechr-star" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@main/assets/banner.png" alt="不解风吹 / borechr-star" width="100%" />
 </div>
 
 <br />
@@ -9,50 +9,59 @@
 
 ### 不解风吹 · borechr-star
 
-<sub>Independent developer — Windows systems, real-time audio, reverse engineering</sub>
+<sub>Software Reverse Engineer — binary analysis, Windows internals, protocol reversing</sub>
 
 </div>
 
 <br />
 
-> 我不太相信「能跑就行」。一个东西要么能被解释清楚，要么迟早会以最难堪的方式坏掉。
+> 黑盒只是还没被读过的代码。我喜欢知道一个程序为什么这样跑。
 
 <br />
 
 ## 自述
 
-我写 Windows 上的程序，方向集中在两处：**听得见的系统**，和**拆得开的黑盒**。
+我做软件逆向：把编译完的东西拆回它本该有的样子——结构、调用链、判断条件，以及作者当年留下的一点点疏忽。
 
-前者把音频当作一等公民——采样率、分频点、延迟预算、动态余量，每一个数字都要对得上耳朵；后者把封装、注入、混淆一层层剥开，先弄明白它为什么这样运行，再决定要不要用更干净的方式重写一遍。
+- **静态**：反汇编、控制流还原、字符串与交叉引用、编译器与运行时指纹
+- **动态**：调试器断点、内存与调用栈、API 追踪、行为对比
+- **脱壳与反混淆**：识别保护方案，转储、修复导入表、还原被抹掉的逻辑
+- **协议与文件格式**：抓包、字段推断、构造样本回放验证
 
-写代码之外的时间，多半在读别人的实现。读得越多越清楚：难的不是把功能做出来，而是让它在别人的机器上、在差一档的耳机里、在凌晨三点的关键时刻，依然成立。
+判断标准只有一条：**能不能复现**。看得懂不算，能写出来、能让别人跑出同样结果才算。
 
 <br />
 
 <table>
   <tr><td><b>NAME</b></td><td>不解风吹</td></tr>
   <tr><td><b>ALIAS</b></td><td>borechr-star</td></tr>
-  <tr><td><b>FIELD</b></td><td>Windows · Real-Time Audio · Reverse Engineering</td></tr>
-  <tr><td><b>PRINCIPLE</b></td><td>可复现 · 可解释 · 克制</td></tr>
+  <tr><td><b>ROLE</b></td><td>Software Reverse Engineer</td></tr>
+  <tr><td><b>FIELD</b></td><td>Binary Analysis · Windows Internals · Protocol Reversing</td></tr>
+  <tr><td><b>TOOLCHAIN</b></td><td>IDA · x64dbg · WinDbg · Frida · Python</td></tr>
 </table>
 
 <br />
 
-## 三条原则
+## 奖项与荣誉
+
+<!-- 收到真实奖项后按「年份 · 赛事 · 奖项」逐条替换本段 -->
+<sub>竞赛、漏洞提交与作品评选的记录正在整理，稍后补齐。</sub>
+
+<br />
+
+## 原则
 
 **可复现** —— 结论要能被别人重新跑出来，包括失败的那一次。
 
-**可解释** —— 每个参数都有理由。调参不该是玄学，感觉也不该是唯一的证据。
+**可解释** —— 每条指令都有出处。说不清为什么跳到这里，就等于没读明白。
 
-**克制** —— 不碰不该碰的边界。能做得出来，不等于应该去做。
+**克制** —— 只在授权范围内动手。能拆开，不等于应该拆。
 
 <br />
 
 ## 方向
 
-`实时音频处理` &nbsp; `Windows 系统编程` &nbsp; `桌面工具链` &nbsp; `逆向与安全研究`
-
-在这个列表之外的东西，多半也会去碰一下——好奇心比简历重要。
+`二进制分析` &nbsp; `脱壳与反混淆` &nbsp; `协议逆向` &nbsp; `恶意样本分析` &nbsp; `Windows 内核与系统机制`
 
 <br />
 
