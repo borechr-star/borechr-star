@@ -1,6 +1,6 @@
 <!-- banner 走 jsDelivr（commit 固定，避免缓存旧图；换图后同步改 hash） -->
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@e592d01/assets/banner.svg" alt="不解风吹 / borechr-star" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/borechr-star/borechr-star@b508425/assets/banner.svg" alt="不解风吹 / borechr-star" width="100%" />
 </div>
 
 <p align="center"><sub><i>黑盒只是还没被读过的代码。</i></sub></p>
